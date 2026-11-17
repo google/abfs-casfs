@@ -11,9 +11,6 @@ tracking.
 
 CASFS is the file-system layer of [ABFS (Another Build File Service)](https://github.com/google/abfs).
 
-> [!NOTE]
-> This is not an officially supported Google product.
-
 ## Compatibility
 
 We have an upcoming release planned that will fix many compatibility issues for a wider range of kernels. For the current initial release, we have this AI-scripted analysis of compatibility:
